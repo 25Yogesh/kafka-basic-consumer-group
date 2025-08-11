@@ -1,0 +1,14 @@
+Running Locally
+
+Create Topics (Run admin.js file only one time)
+node admin.js
+
+
+Run Multiple Consumers
+node consumer.js <GROUP_NAME>
+
+
+Run Producer
+node producer.js
+> tony south
+> tony north
